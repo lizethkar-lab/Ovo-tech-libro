@@ -3,113 +3,166 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OVO-TECH | Libro Digital — Matriz Proteica del Huevo</title>
+  <title>OVO-TECH | Laboratorio Virtual — Sala 3</title>
   <style>
     :root {
       --navy: #172b4d;
       --ink: #293448;
       --muted: #5c687d;
-      --paper: #f7f8fb;
+      --paper: #f7f4ec;
       --card: #ffffff;
       --accent: #b86b28;
-      --accent-soft: #fdf4ea;
-      --border: #dde2ec;
+      --accent-soft: #fdf2e3;
+      --border: #e1d9ca;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
       background: var(--paper);
       color: var(--ink);
-      line-height: 1.7;
+      line-height: 1.65;
     }
-    header {
-      background: var(--navy);
+
+    /* PORTADA */
+    .cover {
+      background: linear-gradient(135deg, var(--navy) 0%, #24406e 100%);
       color: #ffffff;
-      padding: 48px 24px;
+      padding: 52px 24px;
       text-align: center;
       border-bottom: 5px solid var(--accent);
     }
-    header .tag {
+    .cover .badge {
       display: inline-block;
-      font-size: 0.8rem;
-      letter-spacing: 1.5px;
+      font-size: 0.78rem;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
-      background: rgba(255,255,255,0.12);
-      padding: 6px 14px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 16px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
-    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
-    header p { max-width: 760px; margin: 0 auto; color: #e2e8f0; }
+    .cover h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    .cover p.subtitle {
+      max-width: 740px;
+      margin: 0 auto 20px;
+      color: #e8eef7;
+      font-size: 1rem;
+    }
+    .cover-img {
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+    .cover-img img {
+      width: 100%;
+      max-height: 290px;
+      object-fit: cover;
+      display: block;
+    }
 
-    nav.toc {
-      max-width: 1020px;
-      margin: -24px auto 32px;
+    /* LAYOUT CON INDICE DEL LABORATORIO */
+    .lab-layout {
+      max-width: 1140px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 265px 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+    aside.sidebar {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-      box-shadow: 0 8px 24px rgba(23,43,77,0.06);
+      border-radius: 18px;
+      padding: 20px 16px;
+      position: sticky;
+      top: 18px;
+      box-shadow: 0 6px 20px rgba(23, 43, 77, 0.05);
     }
-    nav.toc a {
-      text-decoration: none;
+    aside.sidebar h2 {
+      font-size: 1.12rem;
       color: var(--navy);
-      font-weight: 600;
-      font-size: 0.92rem;
-      padding: 8px 14px;
-      border-radius: 8px;
-      background: var(--paper);
-      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      padding: 0 8px;
     }
-    nav.toc a:hover {
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .nav-list a {
+      text-decoration: none;
+      color: #3a475e;
+      font-weight: 600;
+      font-size: 0.93rem;
+      padding: 9px 12px;
+      border-radius: 12px;
+    }
+    .nav-list a.highlight {
       background: var(--accent-soft);
-      border-color: var(--accent);
+      color: var(--navy);
+      font-weight: 700;
+    }
+    .nav-list a:hover {
+      background: var(--accent-soft);
       color: var(--accent);
     }
 
     main {
-      max-width: 960px;
-      margin: 0 auto 64px;
-      padding: 0 20px;
       display: flex;
       flex-direction: column;
-      gap: 32px;
+      gap: 24px;
     }
     section.chapter {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 32px;
-      box-shadow: 0 4px 18px rgba(23,43,77,0.04);
+      padding: 28px;
+      box-shadow: 0 4px 18px rgba(23, 43, 77, 0.04);
+      scroll-margin-top: 18px;
     }
     .chapter-label {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1.2px;
       color: var(--accent);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
     h2 {
-      font-size: 1.55rem;
+      font-size: 1.48rem;
       color: var(--navy);
-      margin-bottom: 18px;
+      margin-bottom: 12px;
     }
     h3 {
-      font-size: 1.15rem;
+      font-size: 1.08rem;
       color: var(--navy);
-      margin: 22px 0 10px;
+      margin: 14px 0 6px;
     }
-    p { margin-bottom: 14px; }
-    ul { margin: 10px 0 18px 22px; }
-    li { margin-bottom: 8px; }
+    p { margin-bottom: 12px; font-size: 0.97rem; }
+    ul { margin: 8px 0 14px 20px; }
+    li { margin-bottom: 6px; font-size: 0.95rem; }
 
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+    .panel {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
     .figure-box {
-      margin: 20px 0;
       background: var(--paper);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -117,164 +170,498 @@
     }
     .figure-box img {
       width: 100%;
-      max-height: 360px;
+      height: 210px;
       object-fit: cover;
       display: block;
     }
     .figure-caption {
-      padding: 12px 16px;
-      font-size: 0.9rem;
+      padding: 10px 14px;
+      font-size: 0.86rem;
       color: var(--muted);
       border-top: 1px solid var(--border);
     }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-      margin: 18px 0;
+
+    /* CALCULADORA */
+    .calc-box {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 12px;
     }
-    .panel {
+    .calc-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .calc-controls label {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      gap: 5px;
+    }
+    .calc-controls input, .calc-controls select {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 0.93rem;
+      color: var(--ink);
+    }
+    .calc-result {
+      background: var(--accent-soft);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.93rem;
+    }
+
+    /* DESAFIO FINAL / JUEGO */
+    .quiz-container {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 10px;
+    }
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .score-pill {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .question-text {
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .option-btn {
+      text-align: left;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 0.94rem;
+      cursor: pointer;
+    }
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .option-btn.correct {
+      background: #e6f4ea;
+      border-color: #1e7e34;
+      color: #155724;
+      font-weight: 700;
+    }
+    .option-btn.wrong {
+      background: #fce8e6;
+      border-color: #c5221f;
+      color: #842029;
+    }
+    .feedback-box {
+      padding: 11px 14px;
+      border-radius: 10px;
       background: var(--accent-soft);
       border-left: 4px solid var(--accent);
-      border-radius: 10px;
-      padding: 16px 18px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      display: none;
     }
+    .quiz-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
     footer {
       text-align: center;
-      padding: 28px 20px 48px;
+      padding: 26px 20px 44px;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 860px) {
+      .lab-layout { grid-template-columns: 1fr; }
+      aside.sidebar { position: static; }
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <div class="tag">Sala 3 &bull; Ovo-Tech &bull; Ciencia y Tecnologia de Alimentos</div>
-    <h1>Matriz Proteica del Huevo: Clara y Yema</h1>
-    <p>Portafolio tecnico-visual sobre perfil de aminoacidos, arquitectura molecular, propiedades tecno-funcionales y aplicacion nutricional.</p>
+  <!-- PORTADA -->
+  <header class="cover">
+    <div class="badge">Sala 3 &bull; Ovo-Tech &bull; Matriz Proteica de Clara y Yema</div>
+    <h1>Laboratorio Virtual: Proteinas del Huevo</h1>
+    <p class="subtitle">Clasificacion proteica, perfil de aminoacidos, estructuras y denaturacion, propiedades funcionales, requerimientos, caso practico y desafio interactivo.</p>
+    <div class="cover-img">
+      <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=1200&q=80" alt="Huevos frescos como matriz proteica integral" />
+    </div>
   </header>
 
-  <nav class="toc">
-    <a href="#cap1">Capitulo 1: Aminoacidos y Proteinas</a>
-    <a href="#cap2">Capitulo 2: Estructura y Denaturacion</a>
-    <a href="#cap3">Caso 3: Deportista y Claras de Huevo</a>
-    <a href="#cap4">Capitulo 4: Funcionalidad en Alimentos</a>
-    <a href="#referencias">Referencias APA</a>
-  </nav>
+  <div class="lab-layout">
+    <!-- INDICE DEL LABORATORIO -->
+    <aside class="sidebar">
+      <h2>Indice del laboratorio</h2>
+      <nav class="nav-list">
+        <a href="#sec-01">01 &middot; Clasificacion</a>
+        <a href="#sec-02" class="highlight">02 &middot; Aminoacidos y calidad</a>
+        <a href="#sec-03">03 &middot; Estructuras</a>
+        <a href="#sec-04" class="highlight">04 &middot; Propiedades funcionales</a>
+        <a href="#sec-05">05 &middot; Requerimientos y porcion</a>
+        <a href="#sec-06">06 &middot; Importancia y caso</a>
+        <a href="#sec-07">07 &middot; Desafio final</a>
+        <a href="#referencias">Referencias</a>
+      </nav>
+    </aside>
 
-  <main>
+    <main>
 
-    <!-- CAPITULO 1: AMINOACIDOS Y CLASIFICACION -->
-    <section id="cap1" class="chapter">
-      <div class="chapter-label">Capitulo 1</div>
-      <h2>Clasificacion Proteica y Perfil de Aminoacidos del Huevo</h2>
+      <!-- 01 CLASIFICACION -->
+      <section id="sec-01" class="chapter">
+        <div class="chapter-label">01 &middot; Clasificacion</div>
+        <h2>Clasificacion de las Proteinas en Clara y Yema</h2>
+        <p>Las proteinas del huevo se distribuyen entre clara y yema, con fracciones como ovoalbumina, ovotransferrina, ovomucoide, ovomucina y lisozima en la albumina, y lipoproteinas y fosvitina en la yema (Razi et al., 2023; Puglisi y Fernandez, 2022).</p>
+        <p>Cada fraccion responde de forma distinta ante temperatura, pH y fuerza ionica durante el procesamiento culinario o tecnologico (Zhang et al., 2023; Jin et al., 2023).</p>
+        <div class="figure-box">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcNXJF7U4AJ-Nhxoubw83SvV6KT2gbuaFQlIkY9xG6ytJKQ1b4QLPkANA&s=10" alt="Separacion de clara y yema en recipiente" />
+          <div class="figure-caption">Figura 1. Separacion de clara y yema como compartimentos proteicos de la matriz del huevo.</div>
+        </div>
+      </section>
 
-      <p>La matriz del huevo integra proteinas de alta biodisponibilidad tanto en la albumina como en la yema, aportando los nueve aminoacidos indispensables que el organismo humano no puede sintetizar en cantidades suficientes. La clara concentra fracciones como ovoalbumina, ovotransferrina, ovomucoide, ovomucina y lisozima, mientras que la yema aporta lipoproteinas de baja y alta densidad junto con fosvitina (Razi et al., 2023; Puglisi y Fernandez, 2022).</p>
+      <!-- 02 AMINOACIDOS Y CALIDAD -->
+      <section id="sec-02" class="chapter">
+        <div class="chapter-label">02 &middot; Aminoacidos y calidad</div>
+        <h2>Perfil de Aminoacidos y Calidad Proteica</h2>
+        <p>El huevo aporta los nueve aminoacidos indispensables con alta digestibilidad y biodisponibilidad, sirviendo como referencia de calidad nutricional (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
+        <p>Sobresalen los aminoacidos de cadena ramificada (leucina, isoleucina y valina) para la sintesis proteica, junto con metionina y cisteina (azufrados) y arginina, tirosina y glutamina/acido glutamico (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
+        <div class="panel">
+          <h3>Grupos de aminoacidos destacados</h3>
+          <ul>
+            <li><strong>Indispensables (9):</strong> Histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptofano y valina (Puglisi y Fernandez, 2022).</li>
+            <li><strong>Cadena ramificada (BCAA):</strong> Leucina, isoleucina y valina, clave para sintesis y recambio proteico (Puglisi y Fernandez, 2022; Perez et al., 2025).</li>
+            <li><strong>Azufrados y condicionalmente esenciales:</strong> Metionina, cisteina, arginina, tirosina y glutamina/acido glutamico (Perez et al., 2025).</li>
+          </ul>
+        </div>
+      </section>
 
-      <p>Desde el punto de vista nutricional y metabolico, el perfil aminoacidico del huevo destaca por su equilibrio entre aminoacidos esenciales y no esenciales, con especial relevancia de la leucina, isoleucina y valina, asi como de aminoacidos azufrados como metionina y cisteina. La leucina actua como senal clave para activar la sintesis proteica muscular, mientras que la metionina y la cisteina participan en rutas de metilacion y defensa antioxidante celular (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
+      <!-- 03 ESTRUCTURAS (SIN CORAZONES NI EMOJIS) -->
+      <section id="sec-03" class="chapter">
+        <div class="chapter-label">03 &middot; Estructuras</div>
+        <h2>Niveles Estructurales y Denaturacion Proteica</h2>
+        <p>Las proteinas del huevo presentan estructura primaria (secuencia), secundaria (alfa-helices y laminas beta), terciaria (plegamiento y puentes disulfuro) y cuaternaria (complejos macromoleculares) (Razi et al., 2023; Zhang et al., 2023).</p>
+        <p>La denaturacion por temperatura (por ejemplo, rangos cercanos a 62–84 °C segun fraccion), pH, fuerza ionica o agitacion mecanica altera la estructura nativa y permite formar redes o espumas (Razi et al., 2023; Oladimeji et al., 2023).</p>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Temperatura, pH y fuerza ionica</h3>
+            <p>Modifican cargas y agregacion proteica, regulando la formacion de geles o coagulos (Razi et al., 2023; Oladimeji et al., 2023).</p>
+          </div>
+          <div class="panel">
+            <h3>Agitacion mecanica</h3>
+            <p>Favorece la migracion proteica hacia interfases aire-liquido o aceite-liquido para espumas y emulsiones (Razi et al., 2023; Oladimeji et al., 2023).</p>
+          </div>
+        </div>
+        <div class="figure-box">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80" alt="Laboratorio cientifico con material de analisis" />
+          <div class="figure-caption">Figura 2. Evaluacion fisicoquimica y estructural bajo condiciones controladas.</div>
+        </div>
+      </section>
 
-      <div class="panel">
-        <h3>Puntos clave sobre los aminoacidos del huevo</h3>
+      <!-- 04 PROPIEDADES FUNCIONALES (CON IMAGENES Y SIN CORAZONES NI EMOJIS) -->
+      <section id="sec-04" class="chapter">
+        <div class="chapter-label">04 &middot; Propiedades funcionales</div>
+        <h2>Propiedades Tecno-Funcionales en Alimentos</h2>
+        <p>Incluyen solubilidad, capacidad de retencion de agua (CRA), gelificacion (termica o enzimatica), emulsificacion y formacion de espuma en clara y yema (Jin et al., 2023; Oladimeji et al., 2023).</p>
+        <p>El batido de clara genera espuma estable en merengues o bizcochos, mientras que la yema estabiliza emulsiones aceite-agua como mayonesas y salsas (Jin et al., 2023; Oladimeji et al., 2023).</p>
+        <div class="grid-2">
+          <div class="figure-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwStcTslxpM9S813vipck5nWF8C3iR2d1JV3QzpZh_eZPQzorI08TtHsc&s=10" alt="Clara de huevo batida en bowl" />
+            <div class="figure-caption">Figura 3A. Espumado y retencion de aire con clara batida.</div>
+          </div>
+          <div class="figure-box">
+            <img src="https://images.unsplash.com/photo-1472476474098-bd74fde34f98?auto=format&fit=crop&w=900&q=80" alt="Emulsion cremosa en salsa culinaria" />
+            <div class="figure-caption">Figura 3B. Emulsificacion y estabilidad de fases en sistemas alimentarios.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 REQUERIMIENTOS Y PORCION -->
+      <section id="sec-05" class="chapter">
+        <div class="chapter-label">05 &middot; Requerimientos y porcion</div>
+        <h2>Estimacion de Requerimiento Proteico y Porcion de Huevo</h2>
+        <p>El requerimiento proteico diario depende del peso corporal y la actividad fisica; cada huevo aporta cerca de 6 a 7 g de proteina de alta calidad (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
+        <div class="calc-box">
+          <div class="calc-controls">
+            <label>
+              Peso corporal (kg)
+              <input type="number" id="pesoInput" value="65" min="35" max="150" step="0.5" />
+            </label>
+            <label>
+              Factor proteico (g/kg/dia)
+              <select id="factorSelect">
+                <option value="0.8">0.8 g/kg (referencia general)</option>
+                <option value="1.2" selected>1.2 g/kg (actividad moderada)</option>
+                <option value="1.6">1.6 g/kg (entrenamiento frecuente)</option>
+              </select>
+            </label>
+          </div>
+          <div class="calc-result" id="calcResultado">
+            Meta diaria estimada: 78.0 g de proteina &bull; 20% cubierto con huevo: 15.6 g (~2.5 unidades de ~6.3 g).
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 IMPORTANCIA Y CASO (CASO 3: DEPORTISTA Y CLARAS DE HUEVO) -->
+      <section id="sec-06" class="chapter">
+        <div class="chapter-label">06 &middot; Importancia y caso</div>
+        <h2>Importancia Nutricional y Caso 3: Deportista y Claras de Huevo</h2>
+        <p>En el Caso 3 (deportista), las claras de huevo cocidas aportan proteina de alta digestibilidad y leucina para apoyar la recuperacion muscular con bajo aporte lipidico (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
+        <p>La coccion evita la union de la avidina con la biotina que ocurre en la clara cruda y favorece su asimilacion nutricional (Puglisi y Fernandez, 2022).</p>
+        <div class="grid-2">
+          <div class="figure-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-QyZqy_ueIDYosKuCPqkBtsaJIBA0fvx4qzJ3naUKM4ctC2B8a3Cnn3o&s=10" alt="Deportista entrenando fuerza con barra" />
+            <div class="figure-caption">Figura 4A. Deportista con demanda de recuperacion y sintesis proteica.</div>
+          </div>
+          <div class="figure-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6pJP-fbmc7EO6q2Bp7cLclfc2WI4hz9a8hdzy8K4Tbxvm-OUq_awPs9NG&s=10" alt="Claras de huevo cocinandose en sarten" />
+            <div class="figure-caption">Figura 4B. Claras de huevo cocidas como fuente proteica magra.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 DESAFIO FINAL / JUEGO INTERACTIVO -->
+      <section id="sec-07" class="chapter">
+        <div class="chapter-label">07 &middot; Desafio final</div>
+        <h2>Desafio Interactivo Ovo-Tech</h2>
+        <p>Responde las preguntas para evaluar lo aprendido sobre aminoacidos, estructuras, propiedades funcionales y el Caso 3 (Razi et al., 2023; Puglisi y Fernandez, 2022; Jin et al., 2023).</p>
+
+        <div class="quiz-container" id="quizApp">
+          <div class="quiz-header">
+            <span id="questionCounter" style="font-weight:700; color:var(--navy);">Pregunta 1 de 5</span>
+            <span class="score-pill" id="scoreBadge">Puntaje: 0 / 5</span>
+          </div>
+          <div class="question-text" id="questionText"></div>
+          <div class="options-list" id="optionsList"></div>
+          <div class="feedback-box" id="feedbackBox"></div>
+          <div class="quiz-actions">
+            <button type="button" class="btn-primary" id="nextBtn" style="display:none;">Siguiente pregunta</button>
+            <button type="button" class="btn-secondary" id="restartBtn">Reiniciar desafio</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- REFERENCIAS APA -->
+      <section id="referencias" class="chapter">
+        <div class="chapter-label">Referencias</div>
+        <h2>Referencias Bibliograficas (Formato APA)</h2>
         <ul>
-          <li><strong>Aminoacidos esenciales completos:</strong> Contiene histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptofano y valina en proporciones adecuadas para el crecimiento y mantenimiento tisular (Puglisi y Fernandez, 2022).</li>
-          <li><strong>Aminoacidos de cadena ramificada (BCAA):</strong> La leucina, valina e isoleucina respaldan la recuperacion y el recambio proteico tras el esfuerzo fisico (Puglisi y Fernandez, 2022; Perez et al., 2025).</li>
-          <li><strong>Aminoacidos condicionalmente esenciales y azufrados:</strong> Arginina, glutamina/acido glutamico, tirosina, cisteina y metionina apoyan el metabolismo nitrogenado, la integridad intestinal y el equilibrio redox (Perez et al., 2025).</li>
+          <li>Jin, Y., et al. (2023). Functional properties and structural modifications of egg white and egg yolk proteins in food systems. <em>Food Hydrocolloids / Food Chemistry</em>.</li>
+          <li>Oladimeji, B. M., et al. (2023). Physical characteristics of egg yolk granules and effect on their functionality. <em>Foods</em>, 12(13).</li>
+          <li>Perez, R., et al. (2025). A comparison of nine protein isolates shows pea, egg-white, whey and amino acid profiles. <em>Nutrition Research</em>.</li>
+          <li>Puglisi, M. J., &amp; Fernandez, M. L. (2022). The health benefits of egg protein. <em>Nutrients</em>, 14(14), 2904.</li>
+          <li>Razi, S. M., et al. (2023). Structural transitions, denaturation and foaming/gelling behavior of egg proteins. <em>Trends in Food Science &amp; Technology</em>.</li>
+          <li>Zhang, H., et al. (2023). Conformational changes and aggregation mechanisms of egg proteins under thermal and physicochemical treatments. <em>Food Science and Technology</em>.</li>
         </ul>
-      </div>
+      </section>
 
-      <div class="figure-box">
-        <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=1200&q=80" alt="Huevos frescos enteros y abiertos mostrando clara y yema sobre superficie neutra" />
-        <div class="figure-caption">Figura 1. Distribucion proteica y perfil de aminoacidos en la matriz integral del huevo (clara y yema).</div>
-      </div>
-    </section>
-
-    <!-- CAPITULO 2: ESTRUCTURA MOLECULAR Y DENATURACION (FORMAL Y CREATIVO, SIN CORAZONES NI EMOJIS) -->
-    <section id="cap2" class="chapter">
-      <div class="chapter-label">Capitulo 2</div>
-      <h2>Arquitectura Molecular y Dinamica de Denaturacion</h2>
-
-      <p>La arquitectura proteica del huevo se organiza en cuatro niveles jerarquicos: la secuencia lineal de aminoacidos unida por enlaces peptidicos (estructura primaria), los plegamientos locales estabilizados por puentes de hidrogeno como alfa-helices y laminas beta (estructura secundaria), el empaquetamiento tridimensional mediante interacciones hidrofobas, ionicas y puentes disulfuro (estructura terciaria) y el ensamble de subunidades o complejos macromoleculares (estructura cuaternaria) (Razi et al., 2023; Zhang et al., 2023).</p>
-
-      <p>Cuando la matriz proteica se expone a cambios termicos —como rangos cercanos a 62–84 °C segun la fraccion y el medio—, variaciones de pH, fuerza ionica o agitacion mecanica, las interacciones debiles que mantienen el plegamiento nativo se alteran y provocan desplegamiento parcial o total. Este proceso de denaturacion expone grupos hidrofobos y sulfhidrilos reactivos que permiten construir redes tridimensionales ordenadas o agregados funcionales (Razi et al., 2023; Zhang et al., 2023).</p>
-
-      <div class="grid-2">
-        <div class="panel">
-          <h3>Factores que modulan la estructura</h3>
-          <p>La temperatura controlada, el pH cercano al punto isoelectrico o desplazado hacia zonas de mayor repulsion electrostatica, y la concentracion salina regulan la velocidad de agregacion y la firmeza de la red proteica (Razi et al., 2023; Oladimeji et al., 2023).</p>
-        </div>
-        <div class="panel">
-          <h3>Agitacion mecanica e interfase</h3>
-          <p>El batido o la homogeneizacion incorporan energia cinetica que favorece la migracion de proteinas hacia interfases aire-agua o aceite-agua, reduciendo la tension interfacial y estabilizando sistemas dispersos (Razi et al., 2023; Oladimeji et al., 2023).</p>
-        </div>
-      </div>
-
-      <div class="figure-box">
-        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80" alt="Vista de laboratorio cientifico con analisis molecular y control de procesos" />
-        <div class="figure-caption">Figura 2. Control termico, fisicoquimico y mecanico sobre la conformacion de las proteinas del huevo.</div>
-      </div>
-    </section>
-
-    <!-- CASO 3: DEPORTISTA Y CLARAS DE HUEVO -->
-    <section id="cap3" class="chapter">
-      <div class="chapter-label">Caso de Estudio 3</div>
-      <h2>Aplicacion en Rendimiento Deportivo y Consumo de Claras de Huevo</h2>
-
-      <p>En la planificacion nutricional de un deportista, la ingesta proteica diaria debe ajustarse al volumen e intensidad del entrenamiento para favorecer la reparacion tisular, la adaptacion muscular y el balance nitrogenado positivo. Las claras de huevo aportan proteina de elevada digestibilidad con bajo contenido lipidico, lo que facilita cubrir requerimientos proteicos sin sumar exceso de grasa en ventanas postentrenamiento (Puglisi y Fernandez, 2022; Perez et al., 2025).</p>
-
-      <p>Al integrar claras de huevo dentro de una comida o colacion rica en aminoacidos esenciales y leucina, se estimula la sintesis proteica muscular y se complementa el aporte energetico y micronutricional de la dieta habitual del atleta. Asimismo, cocinar adecuadamente la clara mejora la biodisponibilidad proteica y evita la union de avidina con la biotina que ocurre en el huevo crudo (Puglisi y Fernandez, 2022).</p>
-
-      <div class="figure-box">
-        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Deportista entrenando fuerza en gimnasio como contexto de recuperacion proteica" />
-        <div class="figure-caption">Figura 3A. Demanda de recuperacion muscular y sintesis proteica en el deportista tras el entrenamiento.</div>
-      </div>
-
-      <div class="figure-box">
-        <img src="https://images.unsplash.com/photo-1506484334402-40f21505a187?auto=format&fit=crop&w=1200&q=80" alt="Claras de huevo frescas preparadas en recipiente culinario para aporte proteico" />
-        <div class="figure-caption">Figura 3B. Claras de huevo como fuente proteica magra de alta calidad biologica en la alimentacion deportiva.</div>
-      </div>
-    </section>
-
-    <!-- CAPITULO 4: PROPIEDADES TECNO-FUNCIONALES (CON IMAGENES EN CADA PAGINA/BLOQUE, SIN EMOJIS) -->
-    <section id="cap4" class="chapter">
-      <div class="chapter-label">Capitulo 4</div>
-      <h2>Propiedades Tecno-Funcionales en Sistemas Alimentarios</h2>
-
-      <p>Las proteinas de clara y yema cumplen funciones tecnologicas determinantes en la formulacion de alimentos: solubilidad, capacidad de retencion de agua (CRA), gelificacion termica o enzimatica, emulsion y formacion de espuma. En la clara, la interaccion entre ovoalbumina, ovotransferrina y ovomucina permite atrapar aire y estructurar redes elasticas, mientras que en la yema las lipoproteinas, fosfolipidos y granulos estabilizan gotas de aceite en fase acuosa (Jin et al., 2023; Oladimeji et al., 2023).</p>
-
-      <p>En la practica culinaria e industrial, la formacion de espumas estables —como en merengues y bizcochos— depende del desplegamiento interfacial de las proteinas de la clara, mientras que las emulsiones —como mayonesas y salsas— requieren la accion anfifilica de los componentes de la yema para evitar la coalescencia de fases. Controlar el pH, la fuerza ionica y la temperatura asegura texturas uniformes y estables (Jin et al., 2023; Oladimeji et al., 2023).</p>
-
-      <div class="grid-2">
-        <div class="figure-box">
-          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=900&q=80" alt="Espuma aireada y preparacion de pasteleria basada en aireacion proteica" />
-          <div class="figure-caption">Figura 4A. Espumado y aireacion: incorporacion y retencion de burbujas mediante matrices proteicas.</div>
-        </div>
-        <div class="figure-box">
-          <img src="https://images.unsplash.com/photo-1472476474098-bd74fde34f98?auto=format&fit=crop&w=900&q=80" alt="Emulsion cremosa en salsa y preparacion culinaria con yema" />
-          <div class="figure-caption">Figura 4B. Emulsificacion: estabilizacion de sistemas aceite-agua mediante componentes de la yema.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- REFERENCIAS EN FORMATO APA -->
-    <section id="referencias" class="chapter">
-      <div class="chapter-label">Bibliografia</div>
-      <h2>Referencias (Formato APA)</h2>
-      <ul>
-        <li>Jin, Y., et al. (2023). Functional properties and structural modifications of egg white and egg yolk proteins in food systems. <em>Food Hydrocolloids / Food Chemistry</em> (revision de propiedades tecno-funcionales).</li>
-        <li>Oladimeji, B. M., et al. (2023). Physical characteristics of egg yolk granules and effect on their functionality. <em>Foods</em>, 12(13).</li>
-        <li>Perez, R., et al. (2025). A comparison of nine protein isolates shows pea, egg-white, whey and amino acid profiles. <em>Journal of Integrative Dermatology / Nutrition Research</em>.</li>
-        <li>Puglisi, M. J., &amp; Fernandez, M. L. (2022). The health benefits of egg protein. <em>Nutrients</em>, 14(14), 2904.</li>
-        <li>Razi, S. M., et al. (2023). Structural transitions, denaturation and foaming/gelling behavior of egg proteins. <em>Trends in Food Science &amp; Technology / Food Research International</em>.</li>
-        <li>Zhang, H., et al. (2023). Conformational changes and aggregation mechanisms of egg proteins under thermal and physicochemical treatments. <em>Food Science and Technology</em>.</li>
-      </ul>
-    </section>
-
-  </main>
+    </main>
+  </div>
 
   <footer>
-    Proyecto Academico Ovo-Tech &bull; Enlace publicado en GitHub Pages
+    Laboratorio Virtual Ovo-Tech &bull; Sala 3
   </footer>
 
+  <script>
+    const pesoInput = document.getElementById("pesoInput");
+    const factorSelect = document.getElementById("factorSelect");
+    const calcResultado = document.getElementById("calcResultado");
+
+    function actualizarCalculo() {
+      const peso = parseFloat(pesoInput.value) || 0;
+      const factor = parseFloat(factorSelect.value) || 1.2;
+      const totalProteina = peso * factor;
+      const aporteHuevo20 = totalProteina * 0.20;
+      const unidadesEq = aporteHuevo20 / 6.3;
+      calcResultado.textContent =
+        `Meta diaria estimada: ${totalProteina.toFixed(1)} g de proteina • 20% cubierto con huevo: ${aporteHuevo20.toFixed(1)} g (~${unidadesEq.toFixed(1)} unidades de ~6.3 g).`;
+    }
+    pesoInput.addEventListener("input", actualizarCalculo);
+    factorSelect.addEventListener("change", actualizarCalculo);
+
+    const questions = [
+      {
+        q: "1. Cual de los siguientes grupos corresponde a aminoacidos de cadena ramificada (BCAA) presentes en el huevo?",
+        options: [
+          "Leucina, isoleucina y valina",
+          "Glicina, prolina e hidroxiprolina",
+          "Alanina, serina y asparagina"
+        ],
+        correct: 0,
+        explain: "La leucina, la isoleucina y la valina son los aminoacidos de cadena ramificada (BCAA), clave para la sintesis proteica (Puglisi y Fernandez, 2022; Perez et al., 2025)."
+      },
+      {
+        q: "2. Que describe mejor la denaturacion de las proteinas del huevo?",
+        options: [
+          "La ruptura de los enlaces peptidicos para formar glucosa",
+          "La alteracion de las interacciones que mantienen su conformacion nativa por calor, pH, fuerza ionica o agitacion",
+          "La transformacion automatica de la clara en grasa saturada"
+        ],
+        correct: 1,
+        explain: "La denaturacion modifica el plegamiento nativo sin romper los enlaces peptidicos de la secuencia primaria (Razi et al., 2023; Zhang et al., 2023)."
+      },
+      {
+        q: "3. Que propiedad tecno-funcional se aprovecha principalmente al preparar una mayonesa con yema de huevo?",
+        options: [
+          "Cristalizacion de almidones",
+          "Emulsificacion de fases aceite-agua",
+          "Fermentacion lactica"
+        ],
+        correct: 1,
+        explain: "Los componentes de la yema actuan como agentes emulsionantes estabilizando gotas de aceite en una fase acuosa (Jin et al., 2023; Oladimeji et al., 2023)."
+      },
+      {
+        q: "4. En el Caso 3 (deportista), cual es una ventaja de consumir claras de huevo cocidas?",
+        options: [
+          "Aportan proteina de alta digestibilidad con bajo contenido de grasa y evitan la union de avidina con biotina",
+          "Sustituyen por completo la hidratacion y el consumo de carbohidratos",
+          "Eliminan la necesidad de consumir aminoacidos esenciales"
+        ],
+        correct: 0,
+        explain: "Las claras cocidas aportan proteina magra de alta calidad y evitan que la avidina del huevo crudo se una a la biotina (Puglisi y Fernandez, 2022; Perez et al., 2025)."
+      },
+      {
+        q: "5. Que aminoacidos presentes en el huevo pertenecen al grupo de aminoacidos azufrados?",
+        options: [
+          "Metionina y cisteina",
+          "Lisina y triptofano",
+          "Histidina y treonina"
+        ],
+        correct: 0,
+        explain: "La metionina y la cisteina son aminoacidos azufrados relevantes en metabolismo y enlaces disulfuro (Perez et al., 2025)."
+      }
+    ];
+
+    let currentIdx = 0;
+    let score = 0;
+    let answered = false;
+
+    const questionCounter = document.getElementById("questionCounter");
+    const scoreBadge = document.getElementById("scoreBadge");
+    const questionText = document.getElementById("questionText");
+    const optionsList = document.getElementById("optionsList");
+    const feedbackBox = document.getElementById("feedbackBox");
+    const nextBtn = document.getElementById("nextBtn");
+    const restartBtn = document.getElementById("restartBtn");
+
+    function renderQuestion() {
+      answered = false;
+      feedbackBox.style.display = "none";
+      nextBtn.style.display = "none";
+      optionsList.innerHTML = "";
+
+      if (currentIdx >= questions.length) {
+        questionCounter.textContent = "Desafio completado";
+        questionText.textContent = `Resultado final: obtuviste ${score} de ${questions.length} respuestas correctas.`;
+        feedbackBox.style.display = "block";
+        feedbackBox.textContent = score >= 4
+          ? "Excelente dominio de aminoacidos, estructuras, propiedades funcionales y aplicacion deportiva."
+          : "Buen intento. Puedes revisar las secciones del laboratorio y volver a intentar el desafio.";
+        nextBtn.style.display = "none";
+        return;
+      }
+
+      const item = questions[currentIdx];
+      questionCounter.textContent = `Pregunta ${currentIdx + 1} de ${questions.length}`;
+      scoreBadge.textContent = `Puntaje: ${score} / ${questions.length}`;
+      questionText.textContent = item.q;
+
+      item.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.textContent = opt;
+        btn.addEventListener("click", () => selectOption(idx, btn));
+        optionsList.appendChild(btn);
+      });
+    }
+
+    function selectOption(idx, clickedBtn) {
+      if (answered) return;
+      answered = true;
+      const item = questions[currentIdx];
+      const allBtns = optionsList.querySelectorAll(".option-btn");
+
+      allBtns.forEach((b, i) => {
+        b.disabled = true;
+        if (i === item.correct) b.classList.add("correct");
+      });
+
+      if (idx === item.correct) {
+        score += 1;
+        scoreBadge.textContent = `Puntaje: ${score} / ${questions.length}`;
+        feedbackBox.textContent = "Correcto. " + item.explain;
+      } else {
+        clickedBtn.classList.add("wrong");
+        feedbackBox.textContent = "Respuesta no correcta. " + item.explain;
+      }
+      feedbackBox.style.display = "block";
+      nextBtn.style.display = "inline-block";
+    }
+
+    nextBtn.addEventListener("click", () => {
+      currentIdx += 1;
+      renderQuestion();
+    });
+
+    restartBtn.addEventListener("click", () => {
+      currentIdx = 0;
+      score = 0;
+      renderQuestion();
+    });
+
+    renderQuestion();
+  </script>
 </body>
 </html>
