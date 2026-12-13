@@ -9,23 +9,55 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5eadb;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
 button{font:inherit;cursor:pointer}.shell{max-width:1120px;margin:auto;padding:20px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 2px}.brand{font-weight:900;letter-spacing:.12em;color:var(--navy)}.brand span{color:var(--orange)}.topbar small{color:var(--muted)}
 .hero{min-height:520px;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;border-radius:28px;background:var(--paper);box-shadow:0 18px 55px #50351c18}
-.hero-copy{padding:clamp(28px,6vw,70px);display:flex;flex-direction:column;justify-content:center}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--coral);font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.6rem,6vw,5.3rem);line-height:.98;margin:18px 0;color:var(--navy);letter-spacing:-.055em}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{max-width:520px;color:#5e6572;font-size:1.08rem}.hero-art{background:radial-gradient(circle at 50% 48%,#ffe7a4 0 22%,transparent 22.5%),linear-gradient(145deg,#f5bd66,#e8785e);display:grid;place-items:center;position:relative;min-height:330px}.egg{width:min(55vw,290px);aspect-ratio:.76;border-radius:52% 48% 48% 52%/60% 60% 40% 40%;background:linear-gradient(145deg,#fffdf1,#f4dfb9);transform:rotate(8deg);box-shadow:inset -18px -16px 35px #d8b78366,0 25px 45px #8b432c35;display:grid;place-items:center;animation:float 4s ease-in-out infinite}.yolk{width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3ad 0 8%,#ffc52f 10% 60%,#e98b17 100%);box-shadow:0 9px 20px #a35d1d55}.bubble{position:absolute;background:#fff9;border:1px solid #fff;padding:10px 15px;border-radius:99px;font-weight:800;color:var(--navy);box-shadow:0 8px 20px #643c2020}.b1{top:16%;left:8%}.b2{right:7%;bottom:17%}
+.hero-copy{padding:clamp(28px,6vw,70px);display:flex;flex-direction:column;justify-content:center}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--coral);font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.6rem,6vw,5.3rem);line-height:.98;margin:18px 0;color:var(--navy);letter-spacing:-.055em}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{max-width:520px;color:#5e6572;font-size:1.08rem}.hero-art{background:radial-gradient(circle at 45% 55%,#ffe2a6 0,transparent 55%),linear-gradient(145deg,#f5bd66,#e8785e);display:grid;place-items:center;position:relative;min-height:330px}.egg{width:min(55vw,290px);aspect-ratio:.76;border-radius:52% 48% 48% 52%/60% 60% 40% 40%;background:linear-gradient(145deg,#fffdf1,#f4dfb9);transform:rotate(8deg);box-shadow:inset -18px -16px 35px #d8b78366,0 25px 45px #8b432c35;display:grid;place-items:center;animation:float 4s ease-in-out infinite}.yolk{width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3ad 0 8%,#ffc52f 10% 60%,#e98b17 100%);box-shadow:0 9px 20px #a35d1d55}.bubble{position:absolute;background:#fff9;border:1px solid #fff;padding:10px 15px;border-radius:99px;font-weight:800;color:var(--navy);box-shadow:0 8px 20px #643c2020}.b1{top:12%;left:7%;z-index:2}.hero-eggs{width:min(72vw,360px);height:auto;animation:bob 4s ease-in-out infinite}.b2{right:6%;bottom:13%;z-index:2}
 .btn{border:0;border-radius:999px;background:var(--navy);color:white;padding:13px 21px;font-weight:800;display:inline-flex;align-items:center;gap:8px;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #172b4633}.btn.orange{background:var(--orange);color:#33230e}.btn.light{background:#f7ead7;color:var(--navy)}.hero .btn{align-self:flex-start;margin-top:16px}
 .layout{display:grid;grid-template-columns:250px 1fr;gap:22px;margin-top:24px}.sidebar{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px;height:max-content;position:sticky;top:14px}.sidebar h3{margin:2px 8px 12px;color:var(--navy)}.navbtn{display:flex;width:100%;text-align:left;border:0;background:transparent;color:#5b6270;padding:10px 12px;border-radius:12px;margin:3px 0;font-weight:700}.navbtn.active,.navbtn:hover{background:#fff0d7;color:var(--navy)}.chapter{display:none;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,42px);box-shadow:0 12px 35px #50351c0d;animation:fade .35s ease}.chapter.active{display:block}.chapter h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;color:var(--navy);margin:8px 0 12px}.chapter h3{color:var(--navy);margin:24px 0 8px}.lead{font-size:1.08rem;color:#626977;max-width:760px}.kicker{color:var(--coral);font-weight:900;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.card{background:#fff9f0;border:1px solid var(--line);border-radius:17px;padding:18px}.card h3{margin:0 0 7px}.card p{margin:5px 0;color:#5d6572}.card .symbol{font-size:2rem}.tag{display:inline-block;background:#ffedc7;color:#77511a;padding:4px 9px;border-radius:99px;font-size:.76rem;font-weight:800;margin:3px}.callout{border-left:5px solid var(--orange);background:#fff3dc;padding:15px 18px;border-radius:0 14px 14px 0;margin:18px 0}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:16px 0}table{border-collapse:collapse;width:100%;min-width:520px;background:white}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid #eee2d2}th{background:#fff0d7;color:var(--navy)}tr:last-child td{border-bottom:0}.steps{counter-reset:step}.step{position:relative;padding:0 0 18px 48px}.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--orange);display:grid;place-items:center;font-weight:900;color:#392609}.meter{height:9px;background:#f0e5d7;border-radius:99px;overflow:hidden}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--coral));transition:width .3s}.quizbox{background:#fff8ec;border:1px solid var(--line);padding:20px;border-radius:18px;margin:14px 0}.answers{display:grid;gap:9px;margin-top:14px}.answer{border:1px solid var(--line);background:white;padding:12px 14px;border-radius:12px;text-align:left;color:var(--ink)}.answer:hover{border-color:var(--orange);background:#fff4dd}.answer.correct{border-color:var(--green);background:#e9f5ef}.answer.wrong{border-color:var(--coral);background:#fff0ed}.feedback{font-weight:800;margin-top:12px;min-height:25px}.quiz-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.footer{padding:28px 5px;text-align:center;color:#737887;font-size:.85rem}.pill{display:inline-block;border-radius:99px;padding:5px 10px;background:#eaf3ee;color:#316c56;font-weight:800;font-size:.75rem}
-@keyframes float{0%,100%{transform:translateY(0) rotate(8deg)}50%{transform:translateY(-13px) rotate(4deg)}}@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.figure{background:#fff9f0;border:1px solid var(--line);border-radius:18px;padding:18px;margin:20px 0;text-align:center}.figure svg{width:100%;height:auto;display:block}.figure figcaption{font-size:.86rem;color:var(--muted);margin-top:10px}.ill{width:100%;height:auto;max-height:120px;display:block;margin:0 auto 10px}.icon{width:58px;height:58px}
+.bars{display:grid;gap:9px;text-align:left}.bar{display:grid;grid-template-columns:105px 1fr 34px;align-items:center;gap:10px;font-size:.9rem;font-weight:700;color:var(--navy)}.track{height:16px;background:#f0e5d7;border-radius:99px;overflow:hidden}.track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--orange),var(--coral))}.bar.top .track i{background:linear-gradient(90deg,#e66c58,#c9473a)}
+.gauge{margin:10px 0}.gauge div{display:flex;justify-content:space-between;font-size:.85rem;font-weight:800;color:var(--navy)}
+.photo{margin:0;border-radius:18px;overflow:hidden;background:#fff9f0;border:1px solid var(--line);box-shadow:0 8px 22px #50351c12}.photo img{width:100%;object-fit:cover;display:block;background:#f3e6d3}.photo figcaption{padding:10px 14px;font-size:.88rem;color:var(--ink)}.photo figcaption span{display:block;font-size:.72rem;color:var(--muted);margin-top:2px}.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0}.single{margin:20px 0}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-art .bubble{z-index:2}
+.pcard{background:#fff9f0;border:1px solid var(--line);border-radius:20px;padding:20px}.pcard img{width:100%;height:210px;object-fit:cover;border-radius:14px;display:block;margin-bottom:14px;background:#f3e6d3}.pcard h3{margin:0 0 6px;color:var(--navy);font-size:1.25rem}.pcard p{margin:0 0 8px;color:#5d6572}.pcard small{color:#9a9fab;font-size:.7rem}.fuentes{margin:24px 0 16px;padding:13px 16px;border-top:2px dashed var(--line);font-size:.86rem;color:var(--muted)}.cita{color:#8a7a66;white-space:nowrap}.hero-frame{position:relative;width:min(78%,430px);aspect-ratio:4/3;border:6px solid #fff;border-radius:26px;overflow:hidden;box-shadow:0 20px 45px #8b432c45;background:#fdf3e3;display:grid;place-items:center}.hero-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-frame svg{width:70%}.case{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:center;background:#fff9f0;border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0}.case img{width:100%;height:280px;object-fit:cover;border-radius:14px;display:block;background:#f3e6d3}@media(max-width:800px){.case{grid-template-columns:1fr}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes float{0%,100%{transform:translateY(0) rotate(8deg)}50%{transform:translateY(-13px) rotate(4deg)}}@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{min-height:300px}.layout{grid-template-columns:1fr}.sidebar{position:static}.navlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.grid{grid-template-columns:1fr}.shell{padding:12px}}
 @media print{body{background:white}.topbar,.sidebar,.hero .btn,.quiz-controls button{display:none!important}.layout{display:block}.chapter{display:block!important;break-inside:avoid;margin:12px 0;box-shadow:none}.hero{min-height:0;box-shadow:none;break-after:page}}
 </style>
-
-<style>
-.photo-banner{width:100%;height:230px;object-fit:cover;border-radius:16px;margin:14px 0 18px;border:1px solid var(--line);box-shadow:0 8px 22px #50351c12}
-.photo-card{width:100%;height:175px;object-fit:cover;border-radius:12px;margin-bottom:10px;border:1px solid var(--line)}
-.cite-note{margin-top:16px;padding:10px 14px;background:#fffaf2;border:1px dashed #dcc8aa;border-radius:12px;font-size:.86rem;color:#575e6b}
-.cite-note b{color:var(--navy)}
-</style>
-
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<radialGradient id="shell" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#fcebd6"/><stop offset=".4" stop-color="#ebc49b"/><stop offset=".82" stop-color="#c8935f"/><stop offset="1" stop-color="#a06c3e"/></radialGradient>
+<radialGradient id="yRaw" cx="34%" cy="30%" r="75%"><stop offset="0" stop-color="#fff9cf"/><stop offset=".16" stop-color="#ffd640"/><stop offset=".65" stop-color="#f6a514"/><stop offset="1" stop-color="#cf6f08"/></radialGradient>
+<radialGradient id="yBoil" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#ffe98a"/><stop offset=".55" stop-color="#fbc93a"/><stop offset="1" stop-color="#e2a11c"/></radialGradient>
+<radialGradient id="bWhite" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#fbf8f1"/><stop offset=".9" stop-color="#ebe1cd"/><stop offset="1" stop-color="#d9cbb1"/></radialGradient>
+<radialGradient id="albThin" cx="45%" cy="45%" r="65%"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f4ead2"/></radialGradient>
+<radialGradient id="albThick" cx="50%" cy="50%" r="55%"><stop offset=".55" stop-color="#efe0b8" stop-opacity=".75"/><stop offset="1" stop-color="#efe0b8" stop-opacity="0"/></radialGradient>
+<radialGradient id="rawW" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fffef8" stop-opacity=".95"/><stop offset=".7" stop-color="#f5edd2" stop-opacity=".85"/><stop offset="1" stop-color="#e6d6a8" stop-opacity=".9"/></radialGradient>
+<radialGradient id="plate" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#f3eee6"/><stop offset="1" stop-color="#d8ccba"/></radialGradient>
+<radialGradient id="foam" cx="42%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f7f3ea"/><stop offset="1" stop-color="#dfd5c2"/></radialGradient>
+<radialGradient id="mayo" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#fffbe2"/><stop offset=".6" stop-color="#f8e8a6"/><stop offset="1" stop-color="#e5cc78"/></radialGradient>
+<radialGradient id="bubble" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#f4f8fb"/><stop offset="1" stop-color="#d8e4ee"/></radialGradient>
+<radialGradient id="oil" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".6" stop-color="#ffd75e"/><stop offset="1" stop-color="#e9ad2a"/></radialGradient>
+<linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#9aa8b4"/><stop offset=".3" stop-color="#eef2f5"/><stop offset=".55" stop-color="#c3ced7"/><stop offset="1" stop-color="#7f8e9b"/></linearGradient>
+<linearGradient id="ceramic" x1="0" x2="1"><stop offset="0" stop-color="#d7dfe7"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c6d2"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a873"/><stop offset="1" stop-color="#a8713f"/></linearGradient>
+<linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf7ee"/><stop offset="1" stop-color="#f0dfc4"/></linearGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#cfdde6" stop-opacity=".75"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".2"/><stop offset=".75" stop-color="#ffffff" stop-opacity=".15"/><stop offset="1" stop-color="#b8cad6" stop-opacity=".8"/></linearGradient>
+<linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e2492b"/><stop offset=".55" stop-color="#ff8a1f"/><stop offset="1" stop-color="#ffd659"/></linearGradient>
+<linearGradient id="air" x1="0" x2="1"><stop offset="0" stop-color="#d0dde8"/><stop offset="1" stop-color="#eef4f8"/></linearGradient>
+<linearGradient id="hel" x1="0" x2="1"><stop offset="0" stop-color="#f29a86"/><stop offset="1" stop-color="#c2412f"/></linearGradient>
+<linearGradient id="arO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc46a"/><stop offset="1" stop-color="#d9800f"/></linearGradient>
+<linearGradient id="arL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0a6"/><stop offset="1" stop-color="#eaa548"/></linearGradient>
+<radialGradient id="sO" cx="35%" cy="30%"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".5" stop-color="#e99b24"/><stop offset="1" stop-color="#a5630c"/></radialGradient>
+<radialGradient id="sC" cx="35%" cy="30%"><stop offset="0" stop-color="#ffc9bd"/><stop offset=".5" stop-color="#e66c58"/><stop offset="1" stop-color="#9e3627"/></radialGradient>
+<radialGradient id="sN" cx="35%" cy="30%"><stop offset="0" stop-color="#7d95b8"/><stop offset=".5" stop-color="#26406a"/><stop offset="1" stop-color="#0d1a2c"/></radialGradient>
+<radialGradient id="sG" cx="35%" cy="30%"><stop offset="0" stop-color="#b6e2cf"/><stop offset=".5" stop-color="#43856f"/><stop offset="1" stop-color="#1f5242"/></radialGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="bl6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#5a3a1a" flood-opacity=".28"/></filter>
+<filter id="speck" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .55  0 0 0 0 .36  0 0 0 0 .2  7 0 0 0 -4.1" result="sp"/><feComposite in="sp" in2="SourceGraphic" operator="in" result="s"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="s"/></feMerge></filter>
+<symbol overflow="visible" id="eggWhole" viewBox="0 0 100 130"><ellipse cx="50" cy="124" rx="36" ry="6" fill="#3b2410" opacity=".25" filter="url(#bl)"/><path d="M50,4 C78,4 96,48 96,80 C96,108 76,126 50,126 C24,126 4,108 4,80 C4,48 22,4 50,4Z" fill="url(#shell)" filter="url(#speck)"/><ellipse cx="34" cy="42" rx="11" ry="21" fill="#fff" opacity=".5" filter="url(#bl)" transform="rotate(-18 34 42)"/></symbol>
+<symbol overflow="visible" id="boiledHalf" viewBox="0 0 140 100"><ellipse cx="72" cy="62" rx="62" ry="34" fill="#4a2e14" opacity=".2" filter="url(#bl6)"/><ellipse cx="70" cy="50" rx="64" ry="42" fill="url(#bWhite)" stroke="#e2d5be" stroke-width="1.5"/><ellipse cx="72" cy="51" rx="27" ry="24" fill="url(#yBoil)"/><ellipse cx="72" cy="51" rx="27" ry="24" fill="none" stroke="#d99a1a" stroke-opacity=".35" stroke-width="2"/><ellipse cx="52" cy="28" rx="22" ry="6" fill="#fff" opacity=".85" filter="url(#bl)"/></symbol>
+<symbol overflow="visible" id="yolkBall" viewBox="0 0 100 100"><ellipse cx="52" cy="90" rx="34" ry="6" fill="#6b3a05" opacity=".25" filter="url(#bl)"/><circle cx="50" cy="48" r="40" fill="url(#yRaw)"/><ellipse cx="36" cy="32" rx="11" ry="7" fill="#fff" opacity=".85" filter="url(#bl)"/><ellipse cx="64" cy="70" rx="12" ry="5" fill="#ffe38a" opacity=".5" filter="url(#bl)"/></symbol>
+</defs></svg>
 <div class="shell">
 <header class="topbar"><div class="brand">OVO<span>•</span>TECH</div><small>Laboratorio virtual · Bioquímica de alimentos</small></header>
 <section class="hero" id="inicio">
@@ -37,11 +69,9 @@ button{font:inherit;cursor:pointer}.shell{max-width:1120px;margin:auto;padding:2
   <p><strong>Integrantes:</strong> Naula Luisa · Campo Amy · Hugo Gabriela · Tinoco Anahela · Guamán Lizeth · Morocho Lia</p>
   <button class="btn orange" onclick="openChapter('c1')">Ingresar al laboratorio <span>→</span></button>
  </div>
- <div class="hero-art" style="background:linear-gradient(145deg,#f5bd66,#e8785e);padding:22px;">
-  <div class="bubble b1">OVO-TECH LAB</div>
-  <img src="https://img.magnific.com/free-photo/top-view-fresh-white-chicken-egg-broken-with-yolk-egg-white_114579-82251.jpg?semt=ais_hybrid&w=740&q=80" alt="Huevo fresco partido mostrando clara y yema" style="width:100%;max-width:340px;height:280px;object-fit:cover;border-radius:22px;border:4px solid #fffdf8;box-shadow:0 18px 36px #5a2c1838;">
-  <div class="bubble b2">Patrón Oro Biológico</div>
-</div>
+ <div class="hero-art"><div class="bubble b1">OVO-TECH LAB</div>
+<div class="hero-frame"><svg viewBox="0 0 360 360" aria-hidden="true"><use href="#eggWhole" x="40" y="20" width="210" height="273"/><use href="#boiledHalf" x="150" y="215" width="190" height="136"/></svg><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Broken_egg_on_black_surface.jpg?width=1000" alt="Huevo roto con la yema dentro de la cáscara" onerror="this.remove()"></div>
+<div class="bubble b2">Patrón Oro Biológico</div></div>
 </section>
 <div class="layout">
 <aside class="sidebar"><h3>Índice del laboratorio</h3><div class="navlist">
@@ -56,125 +86,178 @@ button{font:inherit;cursor:pointer}.shell{max-width:1120px;margin:auto;padding:2
 </div><div style="margin:18px 8px 4px"><div style="display:flex;justify-content:space-between;font-size:.78rem;font-weight:800"><span>Recorrido</span><span id="progressText">0 / 7</span></div><div class="meter"><span id="progressBar"></span></div></div></aside>
 <main>
 <section class="chapter active" id="c1">
-<div class="kicker">Capítulo 01 · Conoce el huevo</div><h2>Clasificación de las proteínas del huevo</h2><p class="lead">Las proteínas se encuentran principalmente en dos partes: la clara y la yema. Cada fracción tiene proteínas con composición y funciones diferentes.</p>
-<img class="photo-banner" src="https://img.magnific.com/free-photo/top-view-fresh-white-chicken-egg-broken-with-yolk-egg-white_114579-82251.jpg?semt=ais_hybrid&w=740&q=80" alt="Huevo fresco con clara y yema sobre superficie oscura">
+<div class="kicker">Capítulo 01 · Conoce el huevo</div><h2>Clasificación de las proteínas del huevo</h2><p class="lead">Las proteínas se encuentran principalmente en dos partes: la clara y la yema. Cada fracción tiene proteínas con composición y funciones diferentes <span class="cita">(Li et al., 2022; Anton et al., 2024)</span>.</p>
+<figure class="figure">
+<svg viewBox="0 0 780 340" role="img" aria-label="Corte realista de un huevo con sus partes señaladas" font-family="Inter,system-ui,sans-serif">
+<ellipse cx="228" cy="305" rx="160" ry="14" fill="#5a3a1a" opacity=".25" filter="url(#bl6)"/>
+<path d="M60,165 C60,75 150,35 245,40 C345,45 390,105 390,165 C390,235 340,290 245,293 C140,296 60,255 60,165Z" fill="url(#shell)" filter="url(#speck)"/>
+<path transform="translate(225,166) scale(.955) translate(-225,-166)" d="M60,165 C60,75 150,35 245,40 C345,45 390,105 390,165 C390,235 340,290 245,293 C140,296 60,255 60,165Z" fill="#f8efdf"/>
+<path transform="translate(225,166) scale(.935) translate(-225,-166)" d="M60,165 C60,75 150,35 245,40 C345,45 390,105 390,165 C390,235 340,290 245,293 C140,296 60,255 60,165Z" fill="url(#albThin)"/>
+<ellipse cx="240" cy="168" rx="115" ry="95" fill="url(#albThick)"/>
+<path d="M82,116 C70,150 70,186 84,216 C104,196 106,138 82,116Z" fill="url(#air)" stroke="#bccbd8" stroke-width="1.5"/>
+<g fill="none" stroke-linecap="round"><path d="M180,170 q-11,-9 -22,0 t-22,0 t-22,0" stroke="#e3d3b0" stroke-width="8"/><path d="M180,170 q-11,-9 -22,0 t-22,0 t-22,0" stroke="#fbf6ea" stroke-width="3" stroke-dasharray="5 3"/><path d="M300,170 q11,9 22,0 t22,0 t22,0" stroke="#e3d3b0" stroke-width="8"/><path d="M300,170 q11,9 22,0 t22,0 t22,0" stroke="#fbf6ea" stroke-width="3" stroke-dasharray="5 3"/></g>
+<circle cx="242" cy="176" r="62" fill="#b06a10" opacity=".25" filter="url(#bl)"/>
+<circle cx="240" cy="170" r="62" fill="url(#yRaw)"/>
+<ellipse cx="218" cy="142" rx="20" ry="11" fill="#fff" opacity=".8" filter="url(#bl)"/>
+<circle cx="256" cy="121" r="7" fill="#fff4d2" stroke="#efd28c" stroke-width="1.5"/>
+<path d="M120,66 C160,46 210,40 250,43" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" filter="url(#bl)"/>
+<g stroke="#172b46" stroke-width="1.5" fill="#172b46"><line x1="320" y1="58" x2="430" y2="48"/><circle cx="320" cy="58" r="3.5"/><line x1="335" y1="118" x2="430" y2="118"/><circle cx="335" cy="118" r="3.5"/><line x1="285" y1="190" x2="430" y2="188"/><circle cx="285" cy="190" r="3.5"/><line x1="362" y1="170" x2="430" y2="258"/><circle cx="362" cy="170" r="3.5"/><line x1="86" y1="196" x2="70" y2="300"/><circle cx="86" cy="196" r="3.5"/></g>
+<g font-size="15" font-weight="800" fill="#172b46"><text x="440" y="46">Cáscara y membranas</text><text x="440" y="116">Clara (albumen)</text><text x="440" y="186">Yema</text><text x="440" y="256">Chalazas</text><text x="20" y="322">Cámara de aire</text></g>
+<g font-size="13" fill="#6c7180"><text x="440" y="65">Protegen el contenido del huevo</text><text x="440" y="135">Ovoalbúmina, ovotransferrina, ovomucoide,</text><text x="440" y="152">ovomucina, lisozima y avidina</text><text x="440" y="205">Lipoproteínas LDL y HDL, fosvitina, livetinas</text><text x="440" y="275">Cordones que mantienen la yema centrada</text></g>
+</svg>
+<figcaption>Corte de un huevo: las proteínas se reparten entre la clara y la yema.</figcaption>
+</figure>
+<div class="photo-row"><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Raw_egg.jpg?width=900" alt="Huevo crudo: la yema rodeada por la clara" loading="lazy" style="height:250px;object-position:center" onerror="this.closest('figure').style.display='none'"><figcaption><b>Huevo crudo: la yema rodeada por la clara</b><span>Foto: João Estêvão A. de Freitas · Wikimedia Commons</span></figcaption></figure><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_raw_egg_with_broken_shell.jpg?width=900" alt="Huevo crudo con la cáscara rota" loading="lazy" style="height:250px;object-position:center" onerror="this.closest('figure').style.display='none'"><figcaption><b>Huevo crudo con la cáscara rota</b><span>Foto: Sauvagette · Wikimedia Commons</span></figcaption></figure></div>
 <div class="grid">
- <article class="card"><div class="symbol">🤍</div><h3>Proteínas de la clara</h3><p><b>Ovoalbúmina:</b> es la proteína más abundante de la clara y contribuye a sus propiedades de gelificación.</p><p><b>Ovotransferrina:</b> se une al hierro y participa en la defensa antimicrobiana.</p><p><b>Ovomucoide:</b> inhibe enzimas proteolíticas como la tripsina.</p><p><b>Ovomucina:</b> contribuye a la viscosidad de la clara y a la estabilidad de la espuma.</p><p><b>Lisozima:</b> presenta actividad antimicrobiana.</p><p><b>Avidina:</b> se une a la biotina (vitamina B7).</p></article>
- <article class="card"><div class="symbol">💛</div><h3>Proteínas de la yema</h3><p><b>Lipoproteínas LDL y HDL:</b> forman parte de las principales fracciones proteico-lipídicas de la yema y participan en la emulsificación.</p><p><b>Fosvitina:</b> fosfoproteína rica en fósforo, con capacidad de unión a minerales.</p><p><b>Livetinas:</b> grupo de proteínas solubles presentes en la yema.</p><p><b>Otras lipoproteínas:</b> contribuyen a la estructura y composición de la yema.</p></article>
+ <article class="card"><svg class="icon" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="31" cy="50" rx="24" ry="5" fill="#5a3a1a" opacity=".18" filter="url(#bl)"/><path d="M30,8 C43,7 55,16 53,28 C57,39 48,51 33,51 C19,54 5,46 8,33 C3,21 15,8 30,8Z" fill="url(#rawW)" stroke="#e2d3ac" stroke-width="1.2"/><ellipse cx="22" cy="20" rx="8" ry="4" fill="#fff" opacity=".9" filter="url(#bl)"/></svg><h3>Proteínas de la clara</h3><p><b>Ovoalbúmina:</b> es la proteína más abundante de la clara y contribuye a sus propiedades de gelificación.</p><p><b>Ovotransferrina:</b> se une al hierro y participa en la defensa antimicrobiana.</p><p><b>Ovomucoide:</b> inhibe enzimas proteolíticas como la tripsina.</p><p><b>Ovomucina:</b> contribuye a la viscosidad de la clara y a la estabilidad de la espuma.</p><p><b>Lisozima:</b> presenta actividad antimicrobiana.</p><p><b>Avidina:</b> se une a la biotina (vitamina B7).</p></article>
+ <article class="card"><svg class="icon" viewBox="0 0 100 100" aria-hidden="true"><use href="#yolkBall" width="100" height="100"/></svg><h3>Proteínas de la yema</h3><p><b>Lipoproteínas LDL y HDL:</b> forman parte de las principales fracciones proteico-lipídicas de la yema y participan en la emulsificación.</p><p><b>Fosvitina:</b> fosfoproteína rica en fósforo, con capacidad de unión a minerales.</p><p><b>Livetinas:</b> grupo de proteínas solubles presentes en la yema.</p><p><b>Otras lipoproteínas:</b> contribuyen a la estructura y composición de la yema.</p></article>
 </div>
 <h3>Clasificación según su composición</h3><div class="grid">
  <article class="card"><span class="tag">Proteínas simples</span><h3>Holoproteínas</h3><p>Están constituidas principalmente por cadenas de aminoácidos.</p></article>
  <article class="card"><span class="tag">Proteínas conjugadas</span><h3>Heteroproteínas</h3><p>Además de la parte proteica, contienen otro componente, como lípidos, carbohidratos o grupos fosfato. Ejemplo: lipoproteínas y fosfoproteínas de la yema.</p></article>
 </div>
-<div class="callout"><b>Para recordar:</b> la avidina se encuentra en la clara y se une a la biotina. La cocción adecuada reduce su capacidad de unión, por eso el huevo cocido permite aprovechar mejor sus proteínas y evita este efecto antinutricional.</div>
-
-<div class="cite-note"><b>Cita en esta página:</b> Según Li et al. (2022), la clara y la yema concentran proteínas bioactivas y funcionales con roles complementarios en la matriz del huevo.</div>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Li et al. (2022); Anton et al. (2024); Attia et al. (2020).</div>
 <button class="btn" onclick="openChapter('c2')">Siguiente capítulo →</button>
 </section>
 
 <section class="chapter" id="c2">
-<div class="kicker">Capítulo 02 · Calidad proteica</div><h2>Aminoácidos esenciales y calidad del huevo</h2><p class="lead">El huevo aporta aminoácidos esenciales, que el organismo necesita obtener mediante la alimentación.</p>
+<div class="kicker">Capítulo 02 · Calidad proteica</div><h2>Aminoácidos esenciales y calidad del huevo</h2><p class="lead">El huevo aporta aminoácidos esenciales, que el organismo necesita obtener mediante la alimentación <span class="cita">(Attia et al., 2020)</span>.</p>
+<div class="single"><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/6-Pack-Chicken-Eggs.jpg?width=900" alt="El huevo: una fuente de proteína de alta calidad" loading="lazy" style="height:230px;object-position:center" onerror="this.closest('figure').style.display='none'"><figcaption><b>El huevo: una fuente de proteína de alta calidad</b><span>Foto: Evan-Amos · Wikimedia Commons</span></figcaption></figure></div>
+
 <div class="tablewrap"><table><thead><tr><th>Aminoácido esencial</th><th>Cantidad aproximada (mg/g de proteína)</th></tr></thead><tbody>
 <tr><td>Histidina</td><td>22</td></tr><tr><td>Isoleucina</td><td>48</td></tr><tr><td>Leucina</td><td>78</td></tr><tr><td>Lisina</td><td>69</td></tr><tr><td>Metionina</td><td>25</td></tr><tr><td>Fenilalanina</td><td>46</td></tr><tr><td>Treonina</td><td>46</td></tr><tr><td>Triptófano</td><td>10</td></tr><tr><td>Valina</td><td>53</td></tr>
 </tbody></table></div>
 <h3>¿Cómo se evalúa la calidad proteica?</h3><div class="grid">
- <article class="card"><span class="tag">Índice químico</span><h3>Comparación de aminoácidos</h3><p>Compara la cantidad de cada aminoácido indispensable con un patrón de referencia. En el ejemplo del trabajo, la leucina se compara con el patrón FAO.</p><p><b>Fórmula:</b> (mg de AA/g de proteína ÷ mg de AA/g de patrón) × 100.</p><p><b>Ejemplo:</b> 78,3 ÷ 61 × 100 = 128 %.</p></article>
- <article class="card"><span class="tag">Digestibilidad</span><h3>PDCAAS y DIAAS</h3><p><b>PDCAAS:</b> combina el perfil de aminoácidos con la digestibilidad proteica fecal. En el trabajo: 1,00.</p><p><b>DIAAS:</b> evalúa la digestibilidad ileal de los aminoácidos esenciales. En el trabajo: 1,13.</p></article>
+ <article class="card"><svg class="ill" viewBox="0 0 240 115" aria-hidden="true" font-family="Inter,system-ui,sans-serif"><path d="M120,30 L105,100 H135Z" fill="#172b46"/><rect x="85" y="98" width="70" height="8" rx="4" fill="#172b46"/><g transform="rotate(-6 120 30)"><rect x="35" y="27" width="170" height="6" rx="3" fill="#e99b24"/><line x1="50" y1="30" x2="50" y2="62" stroke="#172b46" stroke-width="2"/><line x1="190" y1="30" x2="190" y2="62" stroke="#172b46" stroke-width="2"/><path d="M22,62 H78 Q72,80 50,80 Q28,80 22,62Z" fill="#f2d3a6"/><path d="M162,62 H218 Q212,80 190,80 Q168,80 162,62Z" fill="#f2d3a6"/><use href="#eggWhole" x="38" y="33" width="24" height="31"/><text x="190" y="57" text-anchor="middle" font-size="13" font-weight="800" fill="#172b46">FAO</text></g><circle cx="120" cy="30" r="6" fill="#e66c58"/></svg><span class="tag">Índice químico</span><h3>Comparación de aminoácidos</h3><p>Compara la cantidad de cada aminoácido indispensable con un patrón de referencia. En el ejemplo del trabajo, la leucina se compara con el patrón FAO.</p><p><b>Fórmula:</b> (mg de AA/g de proteína ÷ mg de AA/g de patrón) × 100.</p><p><b>Ejemplo:</b> 78,3 ÷ 61 × 100 = 128 %.</p></article>
+ <article class="card"><span class="tag">Digestibilidad</span><h3>PDCAAS y DIAAS</h3><p><b>PDCAAS:</b> combina el perfil de aminoácidos con la digestibilidad proteica fecal. En el trabajo: 1,00.</p><p><b>DIAAS:</b> evalúa la digestibilidad ileal de los aminoácidos esenciales. En el trabajo: 1,13.</p><div class="gauge"><div><span>PDCAAS</span><span>1,00</span></div><div class="meter"><span style="width:83%"></span></div></div><div class="gauge"><div><span>DIAAS</span><span>1,13</span></div><div class="meter"><span style="width:94%"></span></div></div></article>
 </div>
-<div class="callout"><b>Conclusión:</b> el huevo presenta proteína de alta calidad, debido a su perfil de aminoácidos esenciales y su digestibilidad.</div>
-
-<div class="cite-note"><b>Cita en esta página:</b> De acuerdo con Attia et al. (2020) y las recomendaciones nutricionales revisadas (Nordic Council of Ministers, 2023), el perfil de aminoácidos esenciales y la digestibilidad respaldan la alta calidad proteica del huevo.</div>
+<div class="callout"><b>Conclusión:</b> el huevo presenta proteína de alta calidad, debido a su perfil de aminoácidos esenciales y su digestibilidad <span class="cita">(Attia et al., 2020; Evenepoel et al., 1998)</span>.</div>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Attia et al. (2020); Evenepoel et al. (1998).</div>
 <button class="btn" onclick="openChapter('c3')">Siguiente capítulo →</button>
 </section>
 
 <section class="chapter" id="c3">
 <div class="kicker">Capítulo 03 · Organización molecular</div><h2>Los cuatro niveles estructurales</h2><p class="lead">La estructura de una proteína determina su forma y está relacionada con sus propiedades y funciones.</p>
-<img class="photo-banner" style="height:250px;object-fit:contain;background:#fff;padding:8px" src="https://microbenotes.com/wp-content/uploads/2018/05/Protein-Structure-Primary-Secondary-Tertiary-and-Quaternary.jpg" alt="Diagrama de los niveles estructurales de las proteínas: primaria, secundaria, terciaria y cuaternaria">
+<figure class="figure">
+<svg viewBox="0 0 840 215" role="img" aria-label="Los cuatro niveles de estructura de una proteína" font-family="Inter,system-ui,sans-serif">
+<g fill="#fff" stroke="#eadcc8" stroke-width="2"><rect x="5" y="5" width="195" height="205" rx="16"/><rect x="215" y="5" width="195" height="205" rx="16"/><rect x="430" y="5" width="195" height="205" rx="16"/><rect x="640" y="5" width="195" height="205" rx="16"/></g>
+<polyline points="28,100 52,86 76,108 100,88 124,110 148,90 176,104" fill="none" stroke="#c9b79c" stroke-width="3"/>
+<g filter="url(#sh)"><circle cx="28" cy="100" r="13" fill="url(#sO)"/><circle cx="52" cy="86" r="13" fill="url(#sC)"/><circle cx="76" cy="108" r="13" fill="url(#sN)"/><circle cx="100" cy="88" r="13" fill="url(#sG)"/><circle cx="124" cy="110" r="13" fill="url(#sO)"/><circle cx="148" cy="90" r="13" fill="url(#sC)"/><circle cx="176" cy="104" r="13" fill="url(#sN)"/></g>
+<g filter="url(#sh)"><path d="M232,70 q12,-28 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0" fill="none" stroke="url(#hel)" stroke-width="8" stroke-linecap="round"/>
+<path d="M240,112 h115 v-8 l22,16 l-22,16 v-8 h-115z" fill="url(#arO)"/><path d="M392,148 h-115 v-8 l-22,16 l22,16 v-8 h115z" fill="url(#arL)"/></g>
+<path d="M455,120 C462,58 528,50 545,82 S518,142 560,140 S606,92 585,62 S505,160 470,152 S445,105 492,100" fill="none" stroke="url(#hel)" stroke-width="9" stroke-linecap="round" filter="url(#sh)"/>
+<path d="M455,120 C462,58 528,50 545,82" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="545" y1="82" x2="560" y2="140" stroke="#ffc52f" stroke-width="3" stroke-dasharray="4 4"/><text x="568" y="115" font-size="12" font-weight="800" fill="#172b46">S–S</text>
+<g filter="url(#sh)"><circle cx="710" cy="88" r="31" fill="url(#sO)"/><circle cx="768" cy="88" r="31" fill="url(#sC)"/><circle cx="739" cy="136" r="31" fill="url(#sN)"/></g>
+<g font-size="15" font-weight="800" fill="#172b46" text-anchor="middle"><text x="102" y="190">1 · Primaria</text><text x="312" y="190">2 · Secundaria</text><text x="527" y="190">3 · Terciaria</text><text x="737" y="190">4 · Cuaternaria</text></g>
+</svg>
+<figcaption>De la cadena lineal de aminoácidos a la unión de varias subunidades.</figcaption>
+</figure>
 <div class="steps">
  <div class="step"><h3>1. Estructura primaria</h3><p>Secuencia lineal de aminoácidos unidos mediante enlaces peptídicos.</p></div>
- <div class="step"><h3>2. Estructura secundaria</h3><p>Organización local en hélices alfa y láminas beta, estabilizadas principalmente por puentes de hidrógeno.</p></div>
+ <div class="step"><h3>2. Estructura secundaria</h3><p>Organización local en hélices alfa y láminas beta, estabilizadas principalmente por puentes de hidrógeno <span class="cita">(Li et al., 2022)</span>.</p></div>
  <div class="step"><h3>3. Estructura terciaria</h3><p>Conformación tridimensional de una cadena polipeptídica, estabilizada por diferentes interacciones, como puentes disulfuro e interacciones hidrofóbicas.</p></div>
  <div class="step"><h3>4. Estructura cuaternaria</h3><p>Asociación de dos o más subunidades proteicas. En la yema existen complejos como las lipoproteínas.</p></div>
 </div>
 <h3>Factores que pueden modificar la estructura</h3><div class="grid">
- <article class="card"><h3>🌡️ Temperatura</h3><p>El calor puede desnaturalizar las proteínas y modificar su conformación.</p></article>
- <article class="card"><h3>⚗️ pH</h3><p>Modifica las cargas eléctricas y puede cambiar las interacciones entre grupos de la proteína.</p></article>
+ <article class="card"><h3>🌡️ Temperatura</h3><p>El calor puede desnaturalizar las proteínas y modificar su conformación <span class="cita">(Zhang et al., 2023)</span>.</p></article>
+ <article class="card"><h3>⚗️ pH</h3><p>Modifica las cargas eléctricas y puede cambiar las interacciones entre grupos de la proteína <span class="cita">(Jin et al., 2023)</span>.</p></article>
  <article class="card"><h3>🧂 Fuerza iónica</h3><p>Las sales influyen en las cargas e interacciones de las proteínas.</p></article>
- <article class="card"><h3>🥣 Agitación mecánica</h3><p>El batido puede desplegar proteínas de la clara y favorecer la formación de espuma.</p></article>
+ <article class="card"><h3>🥣 Agitación mecánica</h3><p>El batido puede desplegar proteínas de la clara y favorecer la formación de espuma <span class="cita">(Razi et al., 2023)</span>.</p></article>
 </div>
+<div class="single"><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Boiled_eggs,_increasing_in_boiling_time_from_left_to_right.jpg?width=900" alt="El calor desnaturaliza las proteínas: huevos cocidos 4, 7 y 9 minutos" loading="lazy" style="height:230px;object-position:center" onerror="this.closest('figure').style.display='none'"><figcaption><b>El calor desnaturaliza las proteínas: huevos cocidos 4, 7 y 9 minutos</b><span>Foto: Wikisearcher · Wikimedia Commons</span></figcaption></figure></div>
 <div class="callout"><b>Idea clave:</b> desnaturalizar significa modificar la conformación de la proteína; no significa que desaparezcan automáticamente sus aminoácidos.</div>
-
-<div class="cite-note"><b>Cita en esta página:</b> Como señalan Razi et al. (2023) y Zhang et al. (2023), los cambios conformacionales y el despliegue proteico regulan la exposición de grupos clave para su funcionalidad.</div>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Li et al. (2022); Zhang et al. (2023); Jin et al. (2023); Razi et al. (2023).</div>
 <button class="btn" onclick="openChapter('c4')">Siguiente capítulo →</button>
 </section>
 
 <section class="chapter" id="c4">
-<div class="kicker">Capítulo 04 · Aplicaciones en alimentos</div><h2>Propiedades tecnofuncionales</h2><p class="lead">Las proteínas del huevo no solo aportan nutrientes: también ayudan a dar textura, estabilidad y estructura a diferentes preparaciones.</p>
+<div class="kicker">Capítulo 04 · Aplicaciones en alimentos</div><h2>Propiedades tecnofuncionales</h2><p class="lead">Las proteínas del huevo no solo aportan nutrientes: también dan textura, estabilidad y estructura a muchas preparaciones <span class="cita">(Li et al., 2022)</span>.</p>
 <div class="grid">
- <article class="card"><div class="symbol">💧</div><h3>Solubilidad</h3><p>Capacidad de dispersarse o disolverse en un medio acuoso. Depende del pH, la temperatura y las condiciones del medio.</p></article>
- <article class="card"><div class="symbol">🧽</div><h3>Retención de agua</h3><p>Las proteínas pueden retener agua mediante interacciones y redes que se forman durante el procesamiento.</p></article>
- <article class="card"><div class="symbol">🍮</div><h3>Gelificación</h3><p>El calor o ciertas enzimas pueden favorecer la formación de una red tridimensional que da firmeza y retiene agua.</p></article>
- <article class="card"><div class="symbol">🥄</div><h3>Emulsificación</h3><p>Componentes de la yema ayudan a estabilizar gotas de aceite dispersas en agua, como ocurre en la mayonesa.</p></article>
- <article class="card"><div class="symbol">☁️</div><h3>Formación de espuma</h3><p>Al batir la clara, algunas proteínas se ubican en la interfaz aire-agua y forman una película que ayuda a retener burbujas.</p></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bowl_of_egg_whites.jpg?width=700" alt="Solubilidad" loading="lazy" onerror="this.remove()"><h3>Solubilidad</h3><p>Capacidad de dispersarse o disolverse en un medio acuoso. Depende del pH, la temperatura y las condiciones del medio <span class="cita">(Li et al., 2022)</span>.</p><small>Foto: Douglas P. Perkins · Wikimedia Commons</small></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Omelette.JPG?width=700" alt="Retención de agua" loading="lazy" onerror="this.remove()"><h3>Retención de agua</h3><p>Las proteínas retienen agua mediante interacciones y redes que se forman durante el procesamiento, lo que da jugosidad a preparaciones como la tortilla <span class="cita">(Li et al., 2022)</span>.</p><small>Foto: Kcdtsg · Wikimedia Commons</small></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Italian_Creme_Caramel.JPG?width=700" alt="Gelificación" loading="lazy" onerror="this.remove()"><h3>Gelificación</h3><p>El calor favorece la formación de una red tridimensional que da firmeza y atrapa agua, como en el flan <span class="cita">(Zhang et al., 2023)</span>.</p><small>Foto: BokuAlec · Wikimedia Commons</small></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mayonnaise.JPG?width=700" alt="Emulsificación" loading="lazy" onerror="this.remove()"><h3>Emulsificación</h3><p>Las lipoproteínas de la yema se ubican alrededor de las gotas de aceite y evitan que se separen de la fase acuosa <span class="cita">(Anton et al., 2024; Jin et al., 2023)</span>.</p><small>Foto: Miansari66 · Wikimedia Commons</small></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_meringues.jpg?width=700" alt="Formación de espuma" loading="lazy" onerror="this.remove()"><h3>Formación de espuma</h3><p>Al batir la clara, sus proteínas se despliegan en la interfaz aire-agua y forman una película que retiene las burbujas <span class="cita">(Razi et al., 2023)</span>.</p><small>Foto: Marcin Floryan · Wikimedia Commons</small></article>
 </div>
 <h3>Dos ejemplos cotidianos</h3><div class="grid">
- <article class="card"><img class="photo-card" src="https://media.istockphoto.com/id/1406668329/photo/beaten-egg-whites-with-sugar-for-meringue-in-a-mixing-bowl-with-an-electric-hand-whisk.jpg?s=612x612&w=0&k=20&c=fY-ugvugIF1-dpWDfrezxHfFzkTUU5vD1lwgmUyw6q0=" alt="Claras de huevo batidas formando espuma densa"><h3>Clara batida</h3><p>La agitación incorpora aire y las proteínas ayudan a estabilizar las burbujas de la espuma.</p></article>
- <article class="card"><img class="photo-card" src="https://www.mashed.com/img/gallery/mistakes-everyone-makes-with-homemade-mayonnaise/intro-1691952368.jpg" alt="Preparación de emulsión con yema y aceite batidos"><h3>Mayonesa</h3><p>Componentes de la yema ayudan a mantener mezclados el aceite y la fase acuosa.</p></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Beating_egg_whites_before_yolk.jpg?width=700" alt="Clara batida" loading="lazy" onerror="this.remove()"><h3>Clara batida</h3><p>La agitación incorpora aire y las proteínas ayudan a estabilizar las burbujas de la espuma.</p><small>Foto: Nillerdk · Wikimedia Commons</small></article>
+<article class="pcard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mayonaise.jpg?width=700" alt="Mayonesa" loading="lazy" onerror="this.remove()"><h3>Mayonesa</h3><p>Componentes de la yema ayudan a mantener mezclados el aceite y la fase acuosa.</p><small>Foto: Alabama Extension · Wikimedia Commons</small></article>
 </div>
-
-<div class="cite-note"><b>Cita en esta página:</b> Jin et al. (2023) y Anton et al. (2024) destacan el papel interfacial de las proteínas y lipoproteínas del huevo en la estabilidad de espumas y emulsiones.</div>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Li et al. (2022); Zhang et al. (2023); Anton et al. (2024); Jin et al. (2023); Razi et al. (2023).</div>
 <button class="btn" onclick="openChapter('c5')">Siguiente capítulo →</button>
 </section>
 
 <section class="chapter" id="c5">
-<div class="kicker">Capítulo 05 · Nutrición aplicada</div><h2>Ingestas diarias recomendadas</h2><p class="lead">Las necesidades de proteína varían según la edad, el estado fisiológico y el nivel de actividad física.</p>
+<div class="kicker">Capítulo 05 · Nutrición aplicada</div><h2>Ingestas diarias recomendadas</h2><p class="lead">Las necesidades de proteína varían según la edad, el estado fisiológico y el nivel de actividad física <span class="cita">(Nordic Council of Ministers, 2023)</span>.</p>
 <div class="tablewrap"><table><thead><tr><th>Etapa fisiológica</th><th>Requerimiento orientativo</th><th>Importancia</th></tr></thead><tbody>
 <tr><td>Adulto sano</td><td>0,83 g/kg/día</td><td>Mantenimiento y reparación de tejidos.</td></tr><tr><td>Embarazo</td><td>1,1 g/kg/día</td><td>Crecimiento fetal y formación de tejidos.</td></tr><tr><td>Lactancia</td><td>1,3 g/kg/día</td><td>Producción de proteínas para la leche materna.</td></tr><tr><td>Adulto mayor</td><td>1,0–1,2 g/kg/día</td><td>Ayuda a mantener la masa muscular.</td></tr><tr><td>Deportista</td><td>1,4–2,0 g/kg/día</td><td>Recuperación y adaptación muscular.</td></tr>
 </tbody></table></div>
 <h3>Cálculo práctico de una porción</h3><p>Ejemplo del trabajo: persona adulta de 70 kg, usando 0,83 g de proteína por kg al día.</p>
-<div class="card">
+<div class="card steps">
  <div class="step"><h3>Requerimiento diario</h3><p>70 kg × 0,83 g/kg = <b>58,1 g de proteína/día</b>.</p></div>
  <div class="step"><h3>Calcular el 30 %</h3><p>58,1 × 0,30 = <b>17,43 g de proteína</b>.</p></div>
  <div class="step"><h3>Convertir a cantidad de huevo</h3><p>Si el huevo cocido aporta 12,4 g de proteína por cada 100 g: (17,43 × 100) ÷ 12,4 = <b>140,6 g</b>.</p></div>
  <div class="callout"><b>Resultado aproximado:</b> 141 g de huevo cocido, equivalentes a unos 3 huevos grandes sin cáscara. Es un ejemplo de cálculo, no una recomendación individual.</div>
 </div>
-
-<div class="cite-note"><b>Cita en esta página:</b> Los lineamientos de ingesta proteica según etapa fisiológica se alinean con referencias internacionales como Nordic Council of Ministers (2023).</div>
+<div class="single"><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Boiled_Unshelled_Chicken_Eggs_-_Kolkata_2011-02-21_1693.JPG?width=900" alt="Huevos cocidos y pelados, listos para pesar la porción" loading="lazy" style="height:240px;object-position:center" onerror="this.closest('figure').style.display='none'"><figcaption><b>Huevos cocidos y pelados, listos para pesar la porción</b><span>Foto: Biswarup Ganguly · Wikimedia Commons</span></figcaption></figure></div>
+<figure class="figure">
+<svg viewBox="0 0 700 230" role="img" aria-label="Plato con tres huevos cocidos partidos por la mitad" font-family="Inter,system-ui,sans-serif">
+<ellipse cx="205" cy="158" rx="185" ry="62" fill="#5a3a1a" opacity=".22" filter="url(#bl6)"/>
+<ellipse cx="200" cy="140" rx="185" ry="68" fill="url(#plate)" stroke="#e2d6c4" stroke-width="2"/>
+<ellipse cx="200" cy="136" rx="138" ry="46" fill="#fbf8f3" stroke="#ece4d6" stroke-width="2"/>
+<use href="#boiledHalf" x="70" y="78" width="90" height="64"/><use href="#boiledHalf" x="155" y="70" width="90" height="64"/><use href="#boiledHalf" x="240" y="78" width="90" height="64"/>
+<use href="#boiledHalf" x="100" y="118" width="90" height="64"/><use href="#boiledHalf" x="210" y="118" width="90" height="64"/><use href="#boiledHalf" x="155" y="140" width="90" height="64"/>
+<path d="M410,112 h40 l-8,-8 M450,112 l-8,8" fill="none" stroke="#e66c58" stroke-width="4" stroke-linecap="round"/>
+<text x="468" y="72" font-size="26" font-weight="900" fill="#172b46">≈ 3 huevos</text>
+<text x="468" y="102" font-size="16" fill="#293448">≈ 141 g de huevo cocido</text>
+<text x="468" y="128" font-size="16" fill="#293448">≈ 17,4 g de proteína</text>
+<text x="468" y="154" font-size="16" font-weight="800" fill="#e66c58">30 % del día (adulto de 70 kg)</text>
+</svg>
+<figcaption>Así se ve el resultado del cálculo en el plato.</figcaption>
+</figure>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Nordic Council of Ministers (2023).</div>
 <button class="btn" onclick="openChapter('c6')">Siguiente capítulo →</button>
 </section>
 
 <section class="chapter" id="c6">
 <div class="kicker">Capítulo 06 · Aplicación nutricional</div><h2>Importancia nutricional y caso de estudio</h2>
-<img class="photo-banner" src="https://media.istockphoto.com/id/1406668329/photo/beaten-egg-whites-with-sugar-for-meringue-in-a-mixing-bowl-with-an-electric-hand-whisk.jpg?s=612x612&w=0&k=20&c=fY-ugvugIF1-dpWDfrezxHfFzkTUU5vD1lwgmUyw6q0=" alt="Claras de huevo batidas y preparación culinaria">
 <div class="grid">
- <article class="card"><h3>✓ Digestibilidad y biodisponibilidad</h3><p>El huevo contiene proteínas de alta calidad. La cocción adecuada mejora el aprovechamiento de sus proteínas.</p></article>
- <article class="card"><h3>⚙️ Roles fisiológicos</h3><p>Las proteínas participan en la síntesis y reparación de tejidos, defensa inmunológica, transporte de sustancias y funciones metabólicas.</p></article>
- <article class="card"><h3>⚠️ Avidina</h3><p>La avidina de la clara cruda se une a la biotina (vitamina B7), dificultando su aprovechamiento.</p></article>
- <article class="card"><h3>⚠️ Antitripsinas</h3><p>Los inhibidores de proteasas pueden interferir con la acción de enzimas digestivas, como la tripsina.</p></article>
+ <article class="card"><h3>✓ Digestibilidad y biodisponibilidad</h3><p>La proteína del huevo cocido se digiere y aprovecha mejor que la del huevo crudo <span class="cita">(Evenepoel et al., 1998)</span>.</p></article>
+ <article class="card"><h3>⚙️ Roles fisiológicos</h3><p>Las proteínas participan en la síntesis y reparación de tejidos, la defensa inmunológica, el transporte de sustancias y funciones metabólicas.</p></article>
 </div>
 <h3>Caso de estudio: el deportista y las claras crudas</h3>
-<div class="callout"><b>Situación:</b> un deportista consume cuatro claras de huevo crudas en sus batidos porque cree que el calor destruye los aminoácidos.</div>
-<p><b>¿Qué ocurre?</b> La avidina se une a la biotina y los inhibidores de tripsina pueden interferir en la digestión proteica. La cocción desnaturaliza estas proteínas antinutricionales y facilita la digestión de la proteína del huevo.</p>
-<h3>¿Qué beneficios aporta la cocción?</h3>
-<div class="grid">
- <article class="card"><h3>01 · Desnaturalización térmica</h3><p>Modifica la estructura de las proteínas y reduce la actividad de factores antinutricionales.</p></article>
- <article class="card"><h3>02 · Mayor digestibilidad</h3><p>Facilita la acción de las enzimas digestivas y el aprovechamiento de las proteínas.</p></article>
- <article class="card"><h3>03 · Seguridad microbiológica</h3><p>Una cocción adecuada reduce el riesgo de microorganismos patógenos, como Salmonella.</p></article>
+<div class="case">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Protein_shake.jpg?width=800" alt="Batido de proteína en un vaso" loading="lazy" onerror="this.remove()">
+ <div>
+  <span class="tag">El caso</span>
+  <p>Andrés tiene 22 años y entrena en el gimnasio cinco días a la semana. Para ganar masa muscular, todas las mañanas agrega <b>cuatro claras de huevo crudas</b> a su batido.</p>
+  <p>Dice que no las cocina porque <b>cree que el calor destruye los aminoácidos</b> y que así “pierde la proteína”.</p>
+  <p><b>Pregunta:</b> ¿Andrés tiene razón? ¿Está aprovechando mejor la proteína del huevo?</p>
+  <small style="color:#9a9fab;font-size:.7rem">Foto: Sandstein · Wikimedia Commons</small>
+ </div>
 </div>
-<div class="callout"><b>Recomendación final:</b> consumir el huevo correctamente cocido o utilizar productos de huevo pasteurizados en preparaciones sin cocción.</div>
+<h3>Resolución del caso</h3>
+<p><b>No, Andrés no tiene razón.</b> El calor desnaturaliza las proteínas, es decir, cambia su forma, pero no elimina sus aminoácidos. Al contrario, consumir las claras crudas le trae tres desventajas:</p>
+<div class="steps">
+ <div class="step"><h3>Pierde biotina</h3><p>La avidina de la clara cruda se une a la biotina (vitamina B7) y dificulta su absorción. La cocción inactiva la avidina <span class="cita">(Dias et al., 2025)</span>.</p></div>
+ <div class="step"><h3>Digiere peor la proteína</h3><p>Los inhibidores de tripsina, como el ovomucoide, interfieren con las enzimas digestivas. La proteína del huevo cocido se digiere mejor que la del crudo <span class="cita">(Evenepoel et al., 1998)</span>.</p></div>
+ <div class="step"><h3>Corre riesgo de infección</h3><p>El huevo crudo puede contener microorganismos patógenos como <i>Salmonella</i>, que una cocción adecuada elimina.</p></div>
+</div>
 
-<div class="cite-note"><b>Cita en esta página:</b> Estudios clásicos y revisiones recientes sobre digestibilidad y biotina (Evenepoel et al., 1998; Dias et al., 2025) respaldan el efecto de la cocción sobre la biodisponibilidad proteica y micronutricional.</div>
+<div class="callout"><b>Recomendación para Andrés:</b> consumir el huevo bien cocido o usar claras pasteurizadas en su batido.</div>
+<div class="fuentes"><b>Fuentes de este capítulo:</b> Evenepoel et al. (1998); Dias et al. (2025).</div>
 <button class="btn" onclick="openChapter('c7')">Ir al desafío final →</button>
 </section>
 
 <section class="chapter" id="c7">
-<div class="kicker">Capítulo 07 · Evaluación interactiva</div><h2>Escape room: el secreto de OVO-TECH</h2><p class="lead">Resuelve las cinco pruebas para desbloquear el laboratorio. Cada respuesta correcta suma un punto. ¡Tienes que conseguir al menos cuatro!</p>
+<div class="kicker">Capítulo 07 · Evaluación interactiva</div><div class="single"><figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bowl_of_Eggs_(Unsplash).jpg?width=900" alt="El laboratorio OVO-TECH te espera" loading="lazy" style="height:220px;object-position:center 60%" onerror="this.closest('figure').style.display='none'"><figcaption><b>El laboratorio OVO-TECH te espera</b><span>Foto: Cory Seward · Wikimedia Commons</span></figcaption></figure></div>
+<h2>Escape room: el secreto de OVO-TECH</h2><p class="lead">Resuelve las cinco pruebas para desbloquear el laboratorio. Cada respuesta correcta suma un punto. ¡Tienes que conseguir al menos cuatro!</p>
 <div class="quiz-controls"><span class="pill" id="qCount">Prueba 1 de 5</span><span><b>Puntaje: <span id="score">0</span>/5</b></span></div>
 <div class="meter" style="margin:13px 0 18px"><span id="quizBar"></span></div>
 <div class="quizbox"><h3 id="question">Cargando pregunta…</h3><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div></div>
 <div class="quiz-controls"><button class="btn light" onclick="restartQuiz()">↻ Reiniciar</button><button class="btn" id="nextBtn" onclick="nextQuestion()" disabled>Siguiente prueba →</button></div>
 <div id="finalResult" class="callout" style="display:none"></div>
-<div class="cite-note"><b>Cita en esta página:</b> Preguntas basadas en los contenidos de funcionalidad, calidad proteica y cocción del huevo (Li et al., 2022; Anton et al., 2024).</div>
 </section>
 
 <section class="chapter" id="refs">
@@ -190,7 +273,7 @@ button{font:inherit;cursor:pointer}.shell{max-width:1120px;margin:auto;padding:2
 <li>Zhang, T., et al. (2023). <i>Gelation properties of egg white proteins: A systematic review.</i> Comprehensive Reviews in Food Science and Food Safety, 22(6), 4512–4538.</li>
 <li>Attia, Y. A., Al-Harthi, M. A., Korish, M. A., & Shiboob, M. M. (2020). <i>Protein and amino acid content in egg.</i> Animals, 10(3), 406.</li>
 </ul>
-<div class="callout">Este libro se elaboró a partir del trabajo grupal proporcionado. Los valores numéricos de aminoácidos, calidad proteica e ingestas se conservaron como aparecen en ese material. Revisen con su docente las referencias y los datos antes de la entrega final.</div>
+<h3>Créditos de las fotografías</h3><ul style="font-size:.88rem"><li>Huevo roto (portada). Foto: Balise42. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Broken_egg_on_black_surface.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Huevo crudo. Foto: João Estêvão A. de Freitas. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Raw_egg.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Huevo crudo con cáscara rota. Foto: Sauvagette. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Chicken_raw_egg_with_broken_shell.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Caja de huevos. Foto: Evan-Amos. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:6-Pack-Chicken-Eggs.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Huevos con distinto tiempo de cocción. Foto: Wikisearcher. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Boiled_eggs,_increasing_in_boiling_time_from_left_to_right.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Tazón de claras. Foto: Douglas P. Perkins. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Bowl_of_egg_whites.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Tortilla de huevo. Foto: Kcdtsg. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Omelette.JPG" target="_blank" rel="noopener">Ver licencia</a></li><li>Flan. Foto: BokuAlec. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Italian_Creme_Caramel.JPG" target="_blank" rel="noopener">Ver licencia</a></li><li>Mayonesa. Foto: Miansari66. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Mayonnaise.JPG" target="_blank" rel="noopener">Ver licencia</a></li><li>Merengues. Foto: Marcin Floryan. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Home_made_meringues.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Claras batidas. Foto: Nillerdk. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Beating_egg_whites_before_yolk.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Mayonesa en tazón. Foto: Alabama Extension. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Mayonaise.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Huevos cocidos pelados. Foto: Biswarup Ganguly. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Boiled_Unshelled_Chicken_Eggs_-_Kolkata_2011-02-21_1693.JPG" target="_blank" rel="noopener">Ver licencia</a></li><li>Batido de proteína. Foto: Sandstein. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Protein_shake.jpg" target="_blank" rel="noopener">Ver licencia</a></li><li>Tazón de huevos. Foto: Cory Seward. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Bowl_of_Eggs_(Unsplash).jpg" target="_blank" rel="noopener">Ver licencia</a></li></ul>
 <button class="btn light" onclick="window.print()">Imprimir / Guardar como PDF</button>
 </section>
 </main></div>
